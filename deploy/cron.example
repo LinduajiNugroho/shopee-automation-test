@@ -1,0 +1,6 @@
+# Contoh cron: jalankan bot beberapa menit sebelum flash sale (sesuaikan path & waktu).
+# crontab -e
+#
+# 5 11 * * * cd /opt/shopee-flashsale-bot && . .venv/bin/activate && python main.py --run >> logs/cron.log 2>&1
+#
+# Catatan: set FLASH_SALE_DATETIME di .env agar bot menunggu hingga T-100ms.

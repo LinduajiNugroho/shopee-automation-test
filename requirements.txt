@@ -1,0 +1,5 @@
+# Python 3.11+
+playwright>=1.40.0,<2
+python-dotenv>=1.0.0
+ntplib>=0.4.0
+aiohttp>=3.9.0,<4

@@ -1,0 +1,20 @@
+[Unit]
+Description=Shopee Flash Sale Bot (Playwright)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ubuntu
+Group=ubuntu
+WorkingDirectory=/opt/shopee-flashsale-bot
+Environment=PYTHONUNBUFFERED=1
+EnvironmentFile=-/opt/shopee-flashsale-bot/.env
+ExecStart=/opt/shopee-flashsale-bot/.venv/bin/python /opt/shopee-flashsale-bot/main.py --run
+Restart=on-failure
+RestartSec=10
+# Headless Chromium may need larger NOFILE on busy hosts
+LimitNOFILE=65535
+
+[Install]
+WantedBy=multi-user.target
